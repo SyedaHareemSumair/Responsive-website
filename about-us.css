@@ -1,0 +1,208 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar{
+    background-color: black;
+    width: 100%;
+    height: 80px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    position:fixed;
+    top: 0;
+    left: 0;
+    
+}
+
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(135deg,#431452 0%,#f8f557 100%);
+    margin: auto;
+    display: flex;
+    justify-content: center;
+  }
+
+
+  footer{
+    
+    width: 100%;
+    height: 250px;
+    color: #ffffff;
+    text-align: center;
+}
+
+
+.icon{
+    height: 40px;
+    width: 40px;
+    border-radius: 20px;
+    border: 1px solid #000000;
+    margin-top: 10px;
+    margin-right: 5px;
+}
+
+.footer-para{
+    width: 700px;
+    margin: auto;
+    color: #000000;
+}
+
+.footer-head{
+
+    padding-top: 50px;
+    color: #000000;
+}
+
+
+.logo{
+    width: 90px;
+    height: 82px;
+}
+
+ul{
+    display: flex;
+    list-style: none;
+  
+}
+
+ul li a{
+    margin-left: 30px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.icon:hover{
+    height: 43px;
+    width: 43px;
+   
+}
+
+.shopnow{
+    
+    width: 70px;
+    height: 40px;
+    font-size: 14px;
+    border-radius: 5px;
+    color: white;
+    background: linear-gradient(135deg,#f8f557 0%,#66237a 100%);
+    border: none;
+
+}
+
+
+
+
+
+.shopnow:hover{
+    height:42px ;
+    width:72px;
+    color: #4d4d4e;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+.sub-con{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 100px;
+    align-items: center;
+}
+
+
+.about-img{
+    height: 350px;
+    width: 300px;
+    
+    border-radius: 20px;
+}
+
+.abt-head{
+    margin: auto;
+    display: flex;
+    justify-content: center;
+}
+
+.about-us{
+    
+    
+    width: 400px;
+}
+
+@media(max-width:900px){
+    .about-img{
+        height: 250px;
+        width: 200px;
+    }
+
+    .about-us{
+        width: 300px;
+        font-size: 13px;
+    }
+}
+
+@media(max-width:700px){
+    .container{
+        align-items: center;
+        height: 80vh;
+    }
+
+    .about-img{
+        height: 200px;
+        width: 150px;
+    }
+
+    .about-us{
+        width: 250px;
+        font-size: 10px;
+    }
+}
+
+@media(max-width:500px){
+    .container{
+        padding: 0;
+    }
+}
+
+@media(max-width:430px){
+    .sub-container{
+        width: 150px;
+        
+    }
+
+    .container{
+        padding-top: 80px;
+    }
+}
+
+@media(max-width:700px){
+    .about-img{
+        display: none;
+    }
+
+    .sub-container{
+       margin: auto;
+       padding-top: 50px;
+      
+    }
+
+    
+}
